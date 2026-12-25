@@ -27,15 +27,6 @@ I don't just run programs — I ship working software. These are live, self-buil
 
 ---
 
-## What's in progress (built but not published)
-
-Sneak peek into what's next
-
-- **resource-allocation agent** — an agent-driven, resource allocation dashboard that takes multiple project plans and converts them into a dashboard giving insights into who's overallocated and who needs more work
-- **billing-automation agent** — an agent that converts multiple messy Excel files into a polished version that allows for easy weekly and monthly reconciliations.
-
----
-
 
 ## 🛠️ Toolbox
 
