@@ -1,8 +1,8 @@
-# 👋 Shilpi Gupta — Senior Technical Program Manager
+# 👋 Shilpi Gupta, Senior Technical Program Manager
 
-**PMP · PSM-I · 11+ years shipping 0→1 payments & commerce platforms, cloud migrations, and cross-org delivery.**
+**PMP · PSM-I · 11+ years leading payments and commerce platforms, cloud migrations, and cross-org delivery.**
 
-Hands-on TPM with a knack for asking "Why" - In all the places I have worked at, one theme has been consistent - I have asked questions no one else seemed to think about, these in turn led me to find solutions nobody else had thought about. I like to take apart existing processes, ask Why we do them the way we do, and then find more efficient, innovative ways to do them. I am the first one to take the bullet for my teams and the last one to take the credit.
+I am a hands-on technical program manager who asks "why" a lot. I love taking apart a process everyone has accepted, finding out why it works that way, and building something better. I am the first to take the bullet for my teams and the last to take the credit.
 
 📍 Canada · 🔗 [LinkedIn](https://linkedin.com/in/shilpigpt/)
 
@@ -10,27 +10,26 @@ Hands-on TPM with a knack for asking "Why" - In all the places I have worked at,
 
 ## 📊 What I have delivered
 
-- **0→1 integrated payments:** cut quarterly reconciliation 3 weeks → 2 days (87%), prevented ~$500K/yr in losses
-- **Mobile platform API overhaul:** −77% API payload, +12% user retention, −$40K/yr server cost
-- **Loyalty platform re-architecture:** monolith → scalable platform, +15% new-user signups
-- **Personalization engine:** +20% revenue per user
+- **0→1 integrated payments:** cut quarterly reconciliation from 15 working days to 2 (87%) and prevented ~$500K a year in losses
+- **Mobile platform API overhaul:** 77% smaller API responses, 12% higher user retention, $40K a year saved in server costs
+- **Loyalty platform re-architecture:** moved a monolith to a scalable platform, with 15% more new sign-ups
+- **Personalization engine:** 20% more revenue per user, measured against a holdout group
 
 ---
 
 ## 🔧 What I built
 
-I don't just run programs — I ship working software. These are live, self-built tools that I have built working nights and weekends:
+I don't just run programs. I build working software on nights and weekends.
 
-- **[apply-pipeline](https://github.com/CtrlAltDeliver/apply-pipeline)** — an automated, agent-driven job-search pipeline (Python). Discovers open roles across 5 major ATS platforms and 150+ companies, verifies each posting is genuinely open, scores fit against a rubric, and surfaces only true matches. One fine day I got fed up of seeing the same old roles on LinkedIn that LinkedIn thought I was a good match for but I disagreed. I also didn't have enough hours in the day to search jobs, check each of them individually and then apply. So, I did what a good TPM should do, I stood up a roadmap, identified the blockers and dependencies, and built a solution for the problem. I still judge every role and decide which one's worth my time.
-- **[tpm-toolkit](https://github.com/CtrlAltDeliver/tpm-toolkit)** — a bunch of varied tools in my arsenal, some help me hone my TPM craft, some help me gather company context and prepare for an interview, some help me find the best person for a referral from my warm connections list.
-- **[Discord-RAG bot](https://github.com/gilsegev/Discord-RAG-Bot)** (collaborator) — community knowledge retrieval project for the TPM Discord server. It helps members find relevant prior discussions, examples, and community-specific guidance from historical TPM conversations.
+- **[tpm-job-search-kit](https://github.com/CtrlAltDeliver/tpm-job-search-kit)**: start here. An AI-run job search for TPMs that scores roles against your own rubric, runs mock interviews, and learns from the roles you turn down.
+- **[apply-pipeline](https://github.com/CtrlAltDeliver/apply-pipeline)**: the Python engine behind the kit. It searches 180+ companies across 8 hiring platforms and removes roles I have already seen. I built it because I was fed up with LinkedIn showing me the same old roles. I still decide which ones are worth my time.
+- **[tpm-toolkit](https://github.com/CtrlAltDeliver/tpm-toolkit)**: AI skills to score a role, tailor a resume, research a company, and practice interviews.
+- **[Discord RAG bot](https://github.com/gilsegev/Discord-RAG-Bot)**: a live bot, built with two other TPMs, that answers questions from our TPM community's past discussions. I wrote its evaluation spec, own its regression suite, and lead its launch and production readiness.
 
 ---
 
-
 ## 🛠️ Toolbox
 
-- AI tools — Claude Code, Copilot Studio, ChatGPT, PyCharm
-- Program management — JIRA, Confluence, Azure DevOps, MS Project, Visio, Lucidchart, SharePoint
-- Languages and Data — Python, SQL, Power BI
-
+- **AI:** Claude Code, Copilot Studio, ChatGPT
+- **Cloud, languages, and data:** Azure, AWS, Python, SQL, Power BI
+- **Program management:** Jira, Confluence, Azure DevOps, MS Project, Visio, Lucidchart, SharePoint
