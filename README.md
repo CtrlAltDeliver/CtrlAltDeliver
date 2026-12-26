@@ -4,7 +4,7 @@
 
 I am a hands-on technical program manager who asks "why" a lot. I love taking apart a process everyone has accepted, finding out why it works that way, and building something better. I am the first to take the bullet for my teams and the last to take the credit.
 
-📍 Canada · 🔗 [LinkedIn](https://linkedin.com/in/shilpigpt/)
+📍 Canada · 🔗 [Website](https://shilpigupta-tpm.vercel.app) · [LinkedIn](https://linkedin.com/in/shilpigpt/)
 
 ---
 
